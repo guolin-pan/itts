@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.python-version.local
+
+# Env
+.env
+.env.local
+
+# Data (runtime)
+data/users/
+data/users.json
+data/voices/
+
+# Editors
+.vscode/
+.idea/
+
+# uv
+.uv/
+
+# OS
+.DS_Store

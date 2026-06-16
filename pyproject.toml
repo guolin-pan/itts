@@ -1,0 +1,38 @@
+[project]
+name = "itts"
+version = "0.1.0"
+description = "Text-to-MP3 web service with FastAPI backend and vanilla HTML frontend"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "passlib[bcrypt]>=1.7.4",
+    "bcrypt>=4.0,<4.1",
+    "python-jose[cryptography]>=3.3",
+    "python-multipart>=0.0.20",
+    "aiofiles>=24.1",
+    "edge-tts>=7.0",
+]
+
+[project.optional-dependencies]
+# Local Orpheus TTS via Ollama + SNAC. Installs heavy deps (torch, snac, ...).
+# Enable with: uv sync --extra orpheus
+orpheus = [
+    "torch>=2.1",
+    "snac>=1.2",
+    "lameenc>=1.7",
+    "numpy>=1.24",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
