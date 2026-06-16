@@ -760,6 +760,7 @@ dependencies = [
     { name = "bcrypt" },
     { name = "edge-tts" },
     { name = "fastapi" },
+    { name = "jose" },
     { name = "passlib", extra = ["bcrypt"] },
     { name = "pydantic" },
     { name = "pydantic-settings" },
@@ -782,6 +783,7 @@ requires-dist = [
     { name = "bcrypt", specifier = ">=4.0,<4.1" },
     { name = "edge-tts", specifier = ">=7.0" },
     { name = "fastapi", specifier = ">=0.115" },
+    { name = "jose", specifier = ">=1.0.0" },
     { name = "lameenc", marker = "extra == 'orpheus'", specifier = ">=1.7" },
     { name = "numpy", marker = "extra == 'orpheus'", specifier = ">=1.24" },
     { name = "passlib", extras = ["bcrypt"], specifier = ">=1.7.4" },
@@ -806,6 +808,12 @@ sdist = { url = "https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c
 wheels = [
     { url = "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl", hash = "sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67", size = 134899, upload-time = "2025-03-05T20:05:00.369Z" },
 ]
+
+[[package]]
+name = "jose"
+version = "1.0.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/01/3d/832caa69cd0d3be2d608d8290be2221072669aa88e87690837f6b31c480f/jose-1.0.0.tar.gz", hash = "sha256:8436c3617cd94e1ba97828fbb1ce27c129f66c78fb855b4bb47e122b5f345fba", size = 9153, upload-time = "2015-11-13T10:52:21.506Z" }
 
 [[package]]
 name = "lameenc"

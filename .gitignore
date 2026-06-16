@@ -12,7 +12,6 @@ __pycache__/
 # Data (runtime)
 data/users/
 data/users.json
-data/voices/
 
 # Editors
 .vscode/
